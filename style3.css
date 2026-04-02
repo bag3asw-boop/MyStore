@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Rakkas&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Rakkas", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.page-header {
+    text-align: center;
+    padding: 10px;
+    background-color: white;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.page-header h1 {
+    font-weight: 500;
+    font-size: 1.8rem;
+}
+
+.gallery-wrapper {
+    padding: 20px 0;
+}
+
+/* Blue Background Rows */
+.blue-row {
+    background-color: #3b82f6; /* Vivid Blue */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+    margin-bottom: 20px;
+}
+
+/* Common Card Styling */
+.card {
+    background: white;
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+.image-container {
+    width: 100%;
+    aspect-ratio: 1 / 1.4; /* Taller for bookmarks */
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.card h2 {
+    font-weight: 400;
+    font-size: 1.6rem;
+    color: #111;
+}
+
+/* Upload Card Specifics */
+.upload-card {
+    background: white;
+    border: 2px solid black;
+    width: 200px;
+    height: 320px; /* Matches visual height of other cards */
+    padding: 20px 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.upload-card .title {
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.upload-icon {
+    width: 80px;
+    height: 80px;
+}
+
+.upload-card .footer-text {
+    font-size: 0.9rem;
+}
+
+/* CTA Instagram Section */
+.cta-container {
+    color: white;
+    text-align: center;
+    width: 250px;
+}
+
+.cta-container h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.cta-container p {
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+.insta-btn {
+    background: #e0e0e0;
+    color: black;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 8px 25px;
+    border-radius: 10px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.insta-btn:hover {
+    background: #d4d4d4;
+}
+
+.ig-logo {
+    width: 24px;
+    height: 24px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .blue-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .cta-container {
+        margin-top: 20px;
+    }
+}
